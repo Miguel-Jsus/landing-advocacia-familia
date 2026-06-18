@@ -1,0 +1,50 @@
+.pillars {
+  background: var(--ink);
+  padding: 48px 40px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.pillar {
+  padding: 32px 36px;
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.pillar:last-child {
+  border-right: none;
+}
+
+.pillar-num {
+  font-family: var(--font-serif);
+  font-size: 36px;
+  color: var(--accent);
+  font-weight: 600;
+  line-height: 1;
+  margin-bottom: 12px;
+}
+
+.pillar h3 {
+  font-size: 15px;
+  font-weight: 600;
+  color: #F5F3EF;
+  margin-bottom: 8px;
+}
+
+.pillar p {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.5);
+  line-height: 1.65;
+}
+
+@media (max-width: 900px) {
+  .pillars {
+    grid-template-columns: 1fr;
+  }
+  .pillar {
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  .pillar:last-child {
+    border-bottom: none;
+  }
+}
